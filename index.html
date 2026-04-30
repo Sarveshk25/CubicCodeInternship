@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experienced Project & Engineering Leader.">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/IMG_1069.jpg">
+    <title>Vargis Group</title>
+    <!-- Bootstrap min css -->
+    <link rel="stylesheet" href="assets/css/vendor/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/plugins/swiper.css">
+    <link rel="stylesheet" href="assets/css/plugins/odometer.css">
+    <link rel="stylesheet" href="assets/css/vendor/animate.min.css">
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <!-- custom css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        html {
+    scroll-behavior: smooth;
+}
+    </style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script>
+        function showPopup(event) {
+            event.preventDefault(); // Prevent form submission (remove this if you want to submit)
+             
+        }
+    </script>
+    <script>
+        function clearForm(event) {
+            event.preventDefault(); // Prevent form from submitting immediately
+    
+            const form = document.getElementById('contact-form');
+            
+            // Submit the form programmatically
+            fetch(form.action, {
+                method: form.method,
+                body: new FormData(form),
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).then(response => {
+                if (response.ok) {
+                    alert('Form submitted successfully! 🎉');
+                    form.reset(); // Clears the form fields
+                } else {
+                    alert('Form submission failed. Please try again. ❌');
+                }
+            }).catch(error => {
+                alert('Something went wrong! 🚨');
+                console.error(error);
+            });
+        }
+    </script>
+    
+    
+</head>
+
+<body>
+
+    <!-- tpm-header-area start -->
+    <header class="tmp-header-area-start header-one  header--transparent">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="header-content">
+                        <div class="logo">
+                            <a href="index.html">
+                                <img class="logo-dark" src="assets/images/logo/logo1.JPG" alt="logo">
+                                <img class="logo-white" src="assets/images/logo/logo-white.png" alt="logo">
+                            </a>
+                        </div>
+                        <nav class="tmp-mainmenu-nav d-none d-xl-block">
+                            <ul class="tmp-mainmenu">
+                                <li class="has-dropdown">
+                                    <a href="#index">Home
+                                        
+                                    </a>
+                                    
+                                </li>
+                                <li>
+                                    <a href="#about">About</a>
+                                </li>
+                                <li class="has-dropdown">
+                                    <a href="#service">Services
+                                        
+                                    </a>
+                                   
+                                </li>
+                                
+                                <li class="has-dropdown">
+                                    <a href="#project">Project
+                                        
+                                    </a>
+                                    
+                                </li>
+                                <li>
+                                    <a href="#contact">Contact</a>
+                                </li>
+                            </ul>
+
+                        </nav>
+                        <div class="tmp-header-right">
+                            <div class="social-share-wrapper d-none d-md-block">
+                                <div class="social-link">
+                                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                                    <a href="https://www.linkedin.com/in/anildavidvargis?trk=contact-info"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                                </div>
+                            </div>
+                            <div class="actions-area">
+                                <div class="tmp-side-collups-area d-none d-xl-block">
+                                    <button class="tmp-menu-bars tmp_button_active"><i class="fa-regular fa-bars-staggered"></i></button>
+                                </div>
+                                <div class="tmp-side-collups-area d-block d-xl-none">
+                                    <button class="tmp-menu-bars humberger_menu_active"><i class="fa-regular fa-bars-staggered"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- tpm-header-area end -->
+    
+    <div class="d-none d-xl-block">
+        <div class="tmp-sidebar-area tmp_side_bar">
+            <div class="inner">
+                <div class="top-area">
+                    <a href="#index" class="logo">
+                        <img class="logo-dark" src="assets/images/logo/logoV.jpg" alt="logo">
+                        <img class="logo-white" src="assets/images/logo/logo-white.png" alt="logo">
+                    </a>
+                    <div class="close-icon-area">
+                        <button class="tmp-round-action-btn close_side_menu_active">
+                            <i class="fa-sharp fa-light fa-xmark"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="content-wrapper">
+                    <div class="image-area-feature">
+                        <a href="index.html">
+                            <img src="assets/images/logo/download-removebg-preview.jpg" alt="personal-logo">
+                        </a>
+                    </div>
+                    <h5 class="title mt--30"> Innovating Excellence in Engineering & Construction.</h5>
+                    <p class="disc" text-align: justify;>At Vargis Group, we believe in fostering strong partnerships, embracing new challenges, and continuously evolving to meet industry demands.
+                    </p>
+                    <div class="short-contact-area">
+                        <!-- single contact information -->
+                        <div class="single-contact">
+                            <i class="fa-solid fa-phone"></i>
+                            <div class="information tmp-link-animation">
+                                <span>Call Now</span>
+                                <a href="tel:+91 9845942373" class="number">+91 98459 42373 (India)</a>
+                            </div>
+                        </div>
+                        <div class="single-contact">
+                            <i class="fa-solid fa-phone"></i>
+                            <div class="information tmp-link-animation">
+                                <span>Call Now</span>
+                                <a href="tel:+61 416 598 041" class="number">+61 416 598 041 (Australia)</a>
+                            </div>
+                        </div>
+                        <div class="single-contact">
+                            <i class="fa-solid fa-phone"></i>
+                            <div class="information tmp-link-animation">
+                                <span>Call Now</span>
+                                <a href="tel:+1 604 308 5990" class="number">+1 604 308 5990 (Canada)
+                                </a>
+                            </div>
+                        </div>
+                        <!-- single contact information end -->
+
+                        <!-- single contact information -->
+                        <div class="single-contact">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div class="information tmp-link-animation">
+                                <span>Mail Us</span>
+                                <a href="mailto:anilvargis@gmail.com" class="number">anilvargis@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="single-contact">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div class="information tmp-link-animation">
+                                <span>Mail Us</span>
+                                <a href="mailto:anilvargis@hotmail.com" class="number">anilvargis@hotmail.com</a>
+                            </div>
+                        </div>
+                        <!-- single contact information end -->
+
+                        <!-- single contact information -->
+                        
+                        <!-- single contact information end -->
+                    </div>
+                    <!-- social area start -->
+                    <div class="social-wrapper mt--20">
+                        <span class="subtitle">find with me</span>
+                        <div class="social-link">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/in/anildavidvargis?trk=contact-info"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <!-- social area end -->
+                </div>
+            </div>
+        </div>
+        <a class="overlay_close_side_menu close_side_menu_active" href="javascript:void(0);"></a>
+    </div>
+
+<!-- Index Section Start -->
+
+    <section id="index">
+    <div class="d-block d-xl-none">
+        <div class="tmp-popup-mobile-menu">
+            <div class="inner">
+                <div class="header-top">
+                    <div class="logo">
+                        <a href="index.html" class="logo-area">
+                            <img class="logo-dark" src="assets/images/logo/logoV.jpg" alt="logo">
+                            <img class="logo-white" src="assets/images/logo/logo-white.png" alt="logo">
+                        </a>
+
+                    </div>
+                    <div class="close-menu">
+                        <button class="close-button tmp-round-action-btn">
+                            <i class="fa-sharp fa-light fa-xmark"></i>
+                        </button>
+                    </div>
+                </div>
+                <ul class="tmp-mainmenu">
+                    <li class="has-dropdown">
+                        <a href="#index">Home
+                            <i class="fa-regular fa-chevron-down"></i>
+                        </a>
+                        
+                    </li>
+                    <li>
+                        <a href="#about">About</a>
+                    </li>
+                    <li >
+                        <a href="#service">Services
+                            
+                        </a>
+                        
+                    </li>
+                    
+                   
+                    <li class="has-dropdown">
+                        <a href="#project">Project
+                            
+                        </a>
+                        
+                    </li>
+                    <li>
+                        <a href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+
+                <div class="social-wrapper mt--40">
+                    <span class="subtitle">find with me</span>
+                    <div class="social-link">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/anildavidvargis?trk=contact-info"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <!-- social area end -->
+
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- tmp banner area start -->
+    <div class="tmp-banner-one-area">
+        <div class="container">
+            <div class="banner-one-main-wrapper">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 order-lg-2">
+                       <div class="banner-right-content">
+                           <img class="tmp-scroll-trigger tmp-zoom-in animation-order-1" src="assets/images/banner/11zon_resized.png" alt="banner-img">
+                            <!-- <h2 class="banner-big-text-1 up-down">Mechanical Engineer</h2>
+                            <h2 class="banner-big-text-2 up-down-2">Mechanical Engineer</h2> --> 
+                        </div>  
+                    </div>
+                    <div class="col-lg-6 order-lg-1">
+                        <div class="inner">
+                            <span class="sub-title tmp-scroll-trigger tmp-fade-in animation-order-1">Hello,</span>
+                            <h1 class="title tmp-scroll-trigger tmp-fade-in animation-order-2 mt--5">We are
+                                 Vargis Group <br>
+                               <!--    <span class="header-caption">
+                                    <span class="cd-headline clip is-full-width">
+                                        <span class="cd-words-wrapper">
+                                         
+                                            <b class="is-hidden theme-gradient">Project Engineer.</b>
+                                            <b class="is-visible theme-gradient">Industrial & Mechanical Engineer.
+                                                </b>
+                                                
+                                            <b class="is-hidden theme-gradient"> Structural Engineer.</b> 
+                                        </span>
+                                </span>
+                                </span> -->
+                            </h1>
+                            <p class="disc tmp-scroll-trigger tmp-fade-in animation-order-3" style="text-align: justify;">Vargis Group is a dynamic and innovative company specializing in engineering, project management, and construction solutions. With a commitment to excellence, sustainability, and cutting-edge technology, we deliver high-quality services across various industries. Our expertise spans from conceptual design to execution, ensuring efficiency, reliability, and client satisfaction. </p>
+                            <div class="button-area-banner-one tmp-scroll-trigger tmp-fade-in animation-order-4">
+                                <a class="tmp-btn hover-icon-reverse radius-round" href="#project">
+                                    <span class="icon-reverse-wrapper">
+                                        <span class="btn-text">My Projects</span>
+                                    <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                    <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+    <!-- tmp banner area end -->
+    <section class="service-area tmp-section-gap">
+        <div class="container" style="margin-top: 40px;">
+            <div class="owl-carousel service-carousel">
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-1 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-project-diagram"></i>
+                    </div>
+                    <h4 class="service-title"><a>Project Management</a></h4>
+                    <p class="service-para">22+ Projects</p>
+                </div>
+    
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-3 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-ruler-combined"></i>
+                    </div>
+                    <h4 class="service-title"><a>Engineering Design Development</a></h4>
+                    <p class="service-para">7+ Projects</p>
+                </div>
+    
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-4 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-building"></i>
+                    </div>
+                    <h4 class="service-title"><a>Construction Management</a></h4>
+                    <p class="service-para">7+ Projects</p>
+                </div>
+    
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-business-time"></i>
+                    </div>
+                    <h4 class="service-title"><a>Capital Project Leadership</a></h4>
+                    <p class="service-para">15+ Projects</p>
+                </div>
+
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-file-signature"></i>
+                    </div>
+                    <h4 class="service-title"><a>Project and Contract Management</a></h4>
+                    <p class="service-para">15+ Projects</p>
+                </div>
+
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-bezier-curve"></i>
+                    </div>
+                    <h4 class="service-title"><a>Project Engineer</a></h4>
+                    <p class="service-para">5+ Projects</p>
+                </div>
+    
+                <!-- Additional Sections -->
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-receipt"></i>
+                    </div>
+                    <h4 class="service-title"><a>Project Budget and Control</a></h4>
+                    <p class="service-para">12+ Projects</p>
+                </div>
+    
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-ruler-horizontal"></i>
+                    </div>
+                    <h4 class="service-title"><a>Order Of Magnitude</a></h4>
+                    <p class="service-para">10+ Projects</p>
+                </div>
+
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-chart-line"></i>
+                    </div>
+                    <h4 class="service-title"><a>Pre-feasiblity & Feasibility Studies</a></h4>
+                    <p class="service-para">8+ Projects</p>
+                </div>
+
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-industry"></i>
+                    </div>
+                    <h4 class="service-title"><a>Detailed Engineering</a></h4>
+                    <p class="service-para">20+ Projects</p>
+                </div>
+
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-sitemap"></i>
+                    </div>
+                    <h4 class="service-title"><a>Conceptual Design / Basic Engineering</a></h4>
+                    <p class="service-para">14+ Projects</p>
+                </div>
+
+                <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
+                    <div class="service-card-icon">
+                        <i class="fa-light fa-cogs"></i>
+                    </div>
+                    <h4 class="service-title"><a>Commissioning & Operational Handover</a></h4>
+                    <p class="service-para">11+ Projects</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Tpm Service Area Start -->
+
+    
+     <section id="about">
+
+        <!-- Breadcrumb Area Start -->
+    <div class="breadcrumb-area breadcrumb-bg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcrumb-inner text-center">
+                        <h1 class="title split-collab">About Us</h1>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Breadcrumb Area End -->
+
+    <div class="row g-5" style="margin-left: 30px; margin-right: 30px;">
+                <div class="col-lg-6 col-sm-6">
+                    <div class="education-experience-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1">
+                        <h2 class="edu-sub-title">Vision :</h2>
+                        
+                        <p class="edu-para" style="text-align: justify;">To successfully build an end-to-end EPCM
+                     establishment which truely values our employees, customers and the environment, while
+                      ensuring sustainable construction solutions and providing value for money with future reliability.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-sm-6">
+                    <div class="education-experience-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2">
+                        <h2 class="edu-sub-title">Mission :
+                        </h2>
+                        
+                        <p class="edu-para" style="text-align: justify;">To provide strategic design to build project
+                     solutions at fair market value while ensuring high quality and performance at all phases of a project.</p>
+                    </div>
+                </div>
+            </div>
+</section>
+    <!-- Tpm Service Area End -->
+
+
+    <!-- Tpm Counter Area Start -->
+    <section class="counter-area" style="margin-top: 40px;">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-12 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="year-of-expariance-wrapper bg-blur-style-one tmp-scroll-trigger tmp-fade-in animation-order-1">
+                        <div class="year-expariance-wrap">
+                            <!-- <h2 class="year-number"><span class="counter">25 </span> </h2> -->
+                            <h2 class="counter year-number"><span class="odometer" data-count="24">00</span>
+                            </h2>
+                            <h3 class="year-title">Years Of <br> experience</h3>
+                        </div>
+                        <p class="year-para">Engineering and Project Management professional with 23+ years of experience in industrial, infrastructure, and construction sectors.
+                            Skilled in project execution, engineering design, construction management, and capital project leadership across global industries.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="counter-area-right-content">
+                        <div class="row g-5">
+                            <div class="col-lg-6 col-sm-6 col-12">
+                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1">
+                                    <h3 class="counter counter-title"><span class="odometer" data-count="27">00</span>+
+                                    </h3>
+                                    <p class="counter-para">Our Project Complete</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-sm-6 col-12">
+                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2">
+                                    <h3 class="counter counter-title"><span class="odometer" data-count="20">00</span>+
+                                    </h3>
+                                    <p class="counter-para">Our Natural Products</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-sm-6 col-12">
+                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-3">
+                                    <h3 class="counter counter-title"><span class="odometer" data-count="14">00</span>+
+                                    </h3>
+                                    <p class="counter-para">Clients Reviews</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-sm-6 col-12">
+                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-4">
+                                    <h3 class="counter counter-title"><span class="odometer" data-count="10+">00</span>+
+                                    </h3>
+                                    <p class="counter-para">Our Satisfied Clients</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Tpm Counter Area End -->
+
+    <!-- tmp skill area start -->
+    <div class="tmp-skill-area tmp-section-gapTop" style="margin-top: 40px;">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <div class="progress-wrapper"><br>
+                        <div class="content">
+                            <h2 class="custom-title mb--30 tmp-scroll-trigger tmp-fade-in animation-order-1">
+                                Project KPIs <span><img src="assets/images/custom-line/custom-line.png" alt="custom-line"></span>
+                            </h2>
+                            <!-- Start Single Progress Charts -->
+                            <div class="progress-charts">
+                                <h6 class="heading heading-h6">
+                                    Occupational health and safety</h6>
+                                <div class="progress">
+                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.5s" data-wow-delay=".3s" role="progressbar" style="width: 100%; visibility: visible; animation-duration: 0.5s; animation-delay: 0.3s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                        <span class="percent-label">100%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Single Progress Charts -->
+
+                            <!-- Start Single Progress Charts -->
+                            <div class="progress-charts">
+                                <h6 class="heading heading-h6">
+                                    Risk management</h6>
+                                <div class="progress">
+                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.6s" data-wow-delay=".4s" role="progressbar" style="width: 95%; visibility: visible; animation-duration: 0.6s; animation-delay: 0.4s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                        <span class="percent-label">95%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Single Progress Charts -->
+
+                            <!-- Start Single Progress Charts -->
+                            <div class="progress-charts">
+                                <h6 class="heading heading-h6">Environmental compliance</h6>
+                                <div class="progress">
+                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.6s" data-wow-delay=".4s" role="progressbar" style="width: 90%; visibility: visible; animation-duration: 0.6s; animation-delay: 0.4s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                        <span class="percent-label">90%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Single Progress Charts -->
+
+                            <!-- Start Single Progress Charts -->
+                            <div class="progress-charts">
+                                <h6 class="heading heading-h6">Regulatory compliance</h6>
+                                <div class="progress">
+                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay=".6s" role="progressbar" style="width: 97%; visibility: visible; animation-duration: 0.8s; animation-delay: 0.6s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                        <span class="percent-label">97%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Single Progress Charts -->
+                            <div class="progress-charts">
+                                <h6 class="heading heading-h6">Scope definiation and management</h6>
+                                <div class="progress">
+                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay=".6s" role="progressbar" style="width: 97%; visibility: visible; animation-duration: 0.8s; animation-delay: 0.6s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                        <span class="percent-label">97%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="progress-wrapper"><br>
+                        <div class="content">
+                            <h2 class="custom-title mb--30 tmp-scroll-trigger tmp-fade-in animation-order-1">
+                                 <span></span>
+                            </h2>
+                            <!-- Start Single Progress Charts -->
+                            <div class="progress-charts">
+                                <h6 class="heading heading-h6">
+                                    Hazard analysis</h6>
+                                <div class="progress">
+                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.5s" data-wow-delay=".3s" role="progressbar" style="width: 100%; visibility: visible; animation-duration: 0.5s; animation-delay: 0.3s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                        <span class="percent-label">100%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Single Progress Charts -->
+
+                            <!-- Start Single Progress Charts -->
+                            <div class="progress-charts">
+                                <h6 class="heading heading-h6">
+                                    Quality control and assurance</h6>
+                                <div class="progress">
+                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.6s" data-wow-delay=".4s" role="progressbar" style="width: 90%; visibility: visible; animation-duration: 0.6s; animation-delay: 0.4s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                        <span class="percent-label">90%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Single Progress Charts -->
+
+                            <!-- Start Single Progress Charts -->
+                            <div class="progress-charts">
+                                <h6 class="heading heading-h6">
+                                    Project budget control</h6>
+                                <div class="progress">
+                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.7s" data-wow-delay=".5s" role="progressbar" style="width: 96%; visibility: visible; animation-duration: 0.7s; animation-delay: 0.5s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                        <span class="percent-label">96%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Single Progress Charts -->
+
+                            <!-- Start Single Progress Charts -->
+                            <div class="progress-charts">
+                                <h6 class="heading heading-h6">
+                                    Project Scheduling  </h6>
+                                <div class="progress">
+                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay=".6s" role="progressbar" style="width: 90%; visibility: visible; animation-duration: 0.8s; animation-delay: 0.6s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                        <span class="percent-label">90%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Single Progress Charts -->
+
+                            <div class="progress-charts">
+                                <h6 class="heading heading-h6">
+                                    Project safety and project quality  </h6>
+                                <div class="progress">
+                                    <div class="progress-bar wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay=".6s" role="progressbar" style="width: 90%; visibility: visible; animation-duration: 0.8s; animation-delay: 0.6s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                        <span class="percent-label">90%</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- tmp skill area end -->
+
+    
+    <!-- Tpm Education Experience Area Start -->
+     <!--
+    <section class="education-experience tmp-section-gapTop" style="margin-top: 40px;">
+        <div class="container">
+            <div class="section-head mb--50"><br>
+                <div class="section-sub-title center-title tmp-scroll-trigger tmp-fade-in animation-order-1">
+                    <span class="subtitle">Education & Experience</span>
+                </div>
+                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Empowering Creativity
+                     through
+                </h2>
+                <p class="description section-sm tmp-scroll-trigger tmp-fade-in animation-order-3" style="text-align: justify;">Knowledge, Innovation, and Expertise
+
+                    With a strong foundation in engineering principles and project management, 
+                    I have combined technical expertise with creative problem-solving to drive
+                     impactful projects across mining, industrial infrastructure, and energy sectors.</p>
+            </div>
+            <h2 class="custom-title mb-32 tmp-scroll-trigger tmp-fade-in animation-order-1">Education <span><img
+                        src="assets/images/custom-line/custom-line.png" alt="custom-line"></span>
+            </h2>
+            <div class="row g-5">
+                <div class="col-lg-6 col-sm-6">
+                    <div class="education-experience-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1">
+                        <h4 class="edu-sub-title">Master of Engineering - Project Engineering & Management</h4>
+                        <h2 class="edu-sub-title"><b>2004-2006</b></h2>
+                        <p class="edu-para" style="text-align: justify;">Specializing in strategic planning, execution, and optimization of
+                             complex engineering projects. Focused on efficient project delivery, risk management, 
+                             and innovative problem-solving in industrial and infrastructure sectors.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-sm-6">
+                    <div class="education-experience-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2">
+                        <h4 class="edu-sub-title">Bachelor of Engineering - Mechanical Engineering
+                        </h4>
+                        <h2 class="edu-sub-title" ><b>1997-2001</b></h2>
+                        <p class="edu-para" style="text-align: justify;">Specializing in process optimization, systems efficiency, and project management.
+                             Focused on enhancing productivity, reducing costs, and implementing innovative engineering solutions 
+                             across various industries.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="experiences-wrapper">
+                <div class="row" >
+                    
+                    <div class="col-lg-6" style="text-align: center;">
+                        <div class="experiences-wrap-center-content">
+                            <h2 class="custom-title mb-32 tmp-scroll-trigger tmp-fade-in animation-order-1" style="text-align: left;">Experiences 
+                                <span><img src="assets/images/custom-line/custom-line.png" alt="custom-line"></span>
+                            </h2>
+            
+                            <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1"  style="max-width: 800px;">
+                                <h2 class="service-card-num"><span>01.</span>Allnorth Consulting.</h2>
+                                <h3 class="service-card-num" style="font-size: large;">Senior Lead Consultant</h3>
+                                <p class="service-para" style="text-align: justify;">I was employed by Allnorth Consulting as a <b>Senior Lead 
+                                    Consultant</b>, to deliver various type of engineering solutions to clients based on my extensive
+                                     past experience in the mining, O&G and 
+                                    construction industry.</p>
+                            </div>
+            
+                            <div class="service-card-v2  tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2" style="max-width: 800px;">
+                                
+                                <h2 class="service-card-num"><span>02.</span>TRIUMF (University of British Columbia).</h2>
+                                <h3 class="service-card-num" style="font-size: large;">Project Leader</h3>
+                                <p class="service-para" style="text-align: justify;">I was seconded by TRIUMF/UBC as a Project Leader to complete 
+                                    the Detailed Design, Procurement, Construction, Commissioning and Operational 
+                                    Handover of the IAMI facility, executed from a 
+                                    Schematic Design and Schematic Estimate (Class C) completed back in 2016.</p>
+                            </div>
+            
+                            <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2" style="max-width: 800px;">
+                                <h2 class="service-card-num"><span>03.</span>Lycopodium Minerals Canada.</h2>
+                                <h3 class="service-card-num" style="font-size: large;">Senior Superintendent</h3>
+                                <p class="service-para" style="text-align: justify;">I worked with Lycopodium Minerals Canada as a <b>Senior
+                                   Superintendent</b>, while managing the onsite construction of a Fluorspar processing 
+                                    plant including all ancillary facilities for the client – CFI. 
+                                    Lycopodium were awarded the detailed  engineering,procurement and construction of the facility.</p>
+                            </div>
+            
+                            <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1" style="max-width: 800px;">
+                                <h2 class="service-card-num"><span>04.</span>Sibelco Australia Ltd.</h2>
+                                <h3 class="service-card-num" style="font-size: large;">Senior Project Director</h3>
+                                <p class="service-para" style="text-align: justify;">I worked with Sibelco Australia Ltd as a <b>EPCM lead</b>, managing the
+                                    construction of a Kiln - Dual Shaft (Converting Lime Stone  to Quick Lime), Lime Stone Mill and 
+                                    Packaging facility from  concept to 
+                                   commissioning.</p>
+                            </div>
+                        </div>
+                    </div>
+            
+                   
+                    <div class="col-lg-6" style="text-align: center;">
+                        <div class="experiences-wrap-center-content"><br><br><br>
+                            <div class="service-card-v2  tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1" style="max-width: 800px;">
+                                <h2 class="service-card-num"><span>05.</span>Holcim Australia Pty Ltd.</h2>
+                                <h3 class="service-card-num" style="font-size: large;"> Project Manager/Project Lead</h3>
+                                <p class="service-para" style="text-align: justify;">I worked with Holcim as a <b>Construction Project Lead</b>, and
+                                    was responsible for the construction of a 5 M tonnes /annum aggregate processing plant and quarry.</p>
+                            </div>
+                            
+                            <div class="service-card-v2  tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1">
+                                <h2 class="service-card-num"><span>06.</span>Cargill Inc.</h2>
+                                <h3 class="service-card-num" style="font-size: large;">Project Manager/Capital Lead</h3>
+                                <p class="service-para" style="text-align: justify;">I worked with Cargill as a <b>Project Manager/Capital Lead</b>.
+                                    My role was to provide Turnkey Solutions on a range of Projects, which includes
+                                     Construction, Mechanical/Plant, Automation, Safety, 
+                                   Environmental, etc, in various business units.</p>
+                            </div>
+                            
+                            
+
+                            <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1" style="padding-bottom: 65px;">
+                                <h2 class="service-card-num"><span>07.</span>I2M Construction Ltd.</h2>
+                                <h3 class="service-card-num" style="font-size: large;">Project Engineer/Manager</h3>
+                                <p class="service-para" style="text-align: justify;">I was involved in providing construction and PE/PM solutions for two main Projects - 
+                                    an Alumina Refinery Project and a Residential/Commercial Plant Project with two Leading MNC’s in
+                                   India.</p>
+                            </div>
+                            <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2" >
+                                <h2 class="service-card-num"><span>08.</span>Amala Engineering Pvt Ltd.</h2>
+                                <h3 class="service-card-num" style="font-size: large;">Design/Project Engineer</h3>
+                                <p class="service-para" style="text-align: justify;">Post completion of my Bachelor degree, I was offered employment as an
+                                    <b>Engineer Trainee </b>at Amala, where I had worked as an intern during by bachelors degree.
+                                     On completion of the training 
+                                   program as an Engineer- trainee, I was appointed as a <b>Design Engineer</b> and progressively 
+                                   moved up to <b>Project Engineer.</b></p>
+                            </div>
+            
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+                    <div class="col-lg-6">
+                        <div class="experiences-wrap-right-content">
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+    <!-- Tpm Education Experience Area End -->
+
+    <!-- Tpm Latest Service Area Start -->
+     <section id="service">
+
+        <!-- Breadcrumb Area Start -->
+    <div class="breadcrumb-area breadcrumb-bg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcrumb-inner text-center">
+                        <h1 class="title split-collab">Service's</h1>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Breadcrumb Area End -->
+
+    <section class="latest-service-area tmp-section-gapTop">
+        <div class="container">
+            <div class="section-head mb--50">
+                <div class="section-sub-title center-title tmp-scroll-trigger tmp-fade-in animation-order-1">
+                    <span class="subtitle">Latest Service</span>
+                </div>
+                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">
+                </h2>
+                <p class="service-para" style="text-align: justify;"><b>Delivering cutting-edge engineering, 
+                    procurement, and construction management (EPCM) solutions, I specialize in transforming industrial, mining, and 
+                    infrastructure projects across Canada and the USA. With a focus on innovation, efficiency, and sustainability, 
+                    I provide detailed engineering design, feasibility studies, and project execution leadership. Every project is 
+                    an opportunity to shape industries, enhance communities, and drive progress, ensuring excellence from concept to
+                     completion.</b>  </p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1">
+                        <h2 class="service-card-num"><span>01.</span>Detailed Engineering & Design</h2>
+                        <p class="service-para">Tailings impoundment, pipelines, booster stations, and industrial infrastructure.</p>
+                    </div>
+                    <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2">
+                        <h2 class="service-card-num"><span>02.</span>Feasibility & Scoping Studies</h2>
+                        <p class="service-para">Mining expansions, backfill plant implementation, and primary crushing facility assessments.</p>
+                    </div>
+                    <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-3">
+                        <h2 class="service-card-num"><span>03.</span>Construction & Project Management</h2>
+                        <p class="service-para">Overseeing large-scale industrial and mining projects from planning to execution.</p>
+                    </div>
+                    <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-3">
+                        <h2 class="service-card-num"><span>04.</span>Capital Project Leadership</h2>
+                        <p class="service-para"> Managing procurement, budgeting, and execution strategies for high-value projects.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="service-card-user-image">
+                        <img class="tmp-scroll-trigger tmp-zoom-in animation-order-1" src="assets/images/banner/3.jpg" alt="latest-user-image">
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        
+    </section>
+</section>
+    <!-- Tpm Latest Service Area End -->
+
+
+    
+
+    
+
+    <!--Blog End-->
+
+    <!--Project section Start-->
+    <section id="project">
+        
+                    <!-- Breadcrumb Area Start -->
+    <div class="breadcrumb-area breadcrumb-bg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcrumb-inner text-center">
+                        <h1 class="title split-collab">Project's</h1>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Breadcrumb Area End -->
+                        <br>
+        <div class="row g-5">
+            <div class="col-lg-6 col-sm-6" >
+                <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1" style="background-image:url(assets/images/projects-details/4.jpg); max-width: 615px; ">
+                    <ul class="project2">
+                   <li> <p class="edu-sub-title"><b>💼
+                    &nbsp;Allnorth EPCM Senior Lead Consultant for various clients in Canada &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and USA</b></p></li>
+                   <li> <p class="edu-sub-title"><b>💼
+                    &nbsp;Institute for Advanced Medical Isotopes (IAMI) facility</b></p></li>
+                   <li> <p class="edu-sub-title"><b>💼
+                    &nbsp;600,000 tonnes/annum Fluorspar processing facility</b></p></li>
+                   <li> <p class="edu-sub-title"><b>💼
+                    &nbsp;300 Tonne/day Dual shaft Regenerative Kiln</b></p></li>
+                   <li> <p class="edu-sub-title"><b>💼
+                    &nbsp;Lime Stone Milling Plant</b></p></li>
+                   <li> <p class="edu-sub-title"><b>💼
+                    &nbsp;Quicklime & Limestone Packaging Facility (Admin and Distribution)</b></p></li>
+                   <li> <p class="edu-sub-title"><b>💼
+                    &nbsp;Coal Milling plant</b></p></li>
+                   <li> <p class="edu-sub-title"><b>💼
+                    &nbsp;5 M Tonne/annum aggregate process plant</b></p></li>
+                   <li> <p class="edu-sub-title"><b>💼
+                    &nbsp;Canola Oil Refinery</b></p></li>
+                   <li> <p class="edu-sub-title"><b>💼
+                    &nbsp;Engineering & PM Centre</b></p></li>
+                </ul>
+                </div>
+            </div>
+
+            
+            <div class="col-lg-6 col-sm-6" >
+                <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2" style="background-image:url(assets/images/projects-details/4.jpg); max-width: 615px;">
+                    <ul class="project2">
+                        <li> <p class="edu-sub-title"><b>💼
+                            &nbsp;Commercial COE Building Project</b></p></li>
+                        <li> <p class="edu-sub-title"><b>💼
+                            &nbsp;Multi Staged Waste Water & Renewable Energy Project <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(including earth dams)</b></p></li>
+                        <li> <p class="edu-sub-title"><b>💼
+                            &nbsp;Multi Staged Cogeneration Power Plant</b></p></li>
+                        <li> <p class="edu-sub-title"><b>💼
+                            &nbsp;Waste Water System Project</b></p></li>
+                        <li> <p class="edu-sub-title"><b>💼
+                            &nbsp;5.8 km long Effluent Water pipeline</b></p></li>
+                        <li> <p class="edu-sub-title"><b>💼
+                            &nbsp;Fire Suppression Project</b></p></li>
+                        <li> <p class="edu-sub-title"><b>💼
+                            &nbsp;Utilities, Automation, HVAC, Steam generation, Refrigeration</b></p></li>
+                        <li> <p class="edu-sub-title"><b>💼
+                            &nbsp;Residential/Commercial complex Project</b></p></li>
+                        <li> <p class="edu-sub-title"><b>💼
+                            &nbsp;SMPP portion of an Alumina Refinery/Process Plant</b></p></li>
+                        <li> <p class="edu-sub-title"><b>💼
+                            &nbsp;Multiple Light to Heavy Industrial Projects</b></p></li>
+                       
+                     </ul>
+                    
+                    
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    
+    
+    <!--Project section End-->
+
+    <!-- Tpm Get In touch start -->
+     <section id="contact">
+
+         <!-- Breadcrumb Area Start -->
+    <div class="breadcrumb-area breadcrumb-bg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcrumb-inner text-center">
+                        <h1 class="title split-collab">Contact</h1>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Breadcrumb Area End -->
+
+
+<!-- Contact Area Start -->
+<div class="contact-area-wrapper tmp-section-gap">
+    <div class="container">
+        <div class="contact-info-wrap">
+            <div class="row justify-content-center"> <!-- Centering the row -->
+                <div class="col-lg-4 col-md-6 text-center">
+                    <div class="contact-info tmp-scroll-trigger tmponhover tmp-fade-in animation-order-2 d-flex flex-column align-items-center">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <h3 class="title">E-mail</h3>
+                    <p class="para"> <a href="mailto:anilvargis@gmail.com">anilvargis@gmail.com</a></p>
+                <p class="para"> <a href="mailto:anilvargis@hotmail.com">&nbsp;&nbsp;&nbsp;anilvargis@hotmail.com</a></p>
+                <br>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center">
+                    <div class="contact-info tmp-scroll-trigger tmponhover tmp-fade-in animation-order-3 d-flex flex-column align-items-center">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <h3 class="title">Get in Touch with Us</h3>
+                        <p class="para"><a href="tel:+91 98459 42373" style="right: 10px;">+91 98459 42373 (India)</a></p>
+                        <p class="para"><a href="tel:+61 416 598 041">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+61 416 598 041 (Australia)</a></p>
+                        <p class="para"><a href="tel:+1 604 308 5990">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+1 604 308 5990 (Canada)</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Contact Area End -->
+
+
+    <section class="get-in-touch-area tmp-section-gapTop">
+        <div class="container">
+            <div class="contact-get-in-touch-wrap">
+                <div class="get-in-touch-wrapper tmponhover">
+                    <div class="row g-5 align-items-center">
+                        <div class="col-lg-5">
+                            <div class="section-head text-align-left">
+                                <div class="section-sub-title tmp-scroll-trigger tmp-fade-in animation-order-1">
+                                    <span class="subtitle"></span>
+                                </div>
+                                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Got a question? </h2>
+                                <h5 >We're here to help! </h5>
+                                <p class="description tmp-scroll-trigger tmp-fade-in animation-order-3">  
+                                    Whether you want to collaborate, ask about our services, or just say hello, we’d love to hear from you.
+                                     Drop us a message, and we’ll get back to you as soon as possible!</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="contact-inner">
+                                <div class="contact-form">
+                                    <div id="form-messages" class="error"></div>
+                                    <form class="tmp-dynamic-form" id="contact-form"  action="send-mail.php" method="POST" onsubmit="showPopup(event) ;clearForm(event)" >
+                                        <div class="contact-form-wrapper row">
+                                            <div class="col-lg-6">
+                                                <div class="form-group">
+                                                    <input class="input-field" name="name" id="contact-name" placeholder="Your Name" type="text" required>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-lg-6">
+                                                <div class="form-group">
+                                                    <input class="input-field" name="phone" id="contact-phone" placeholder="Phone Number" type="number" required>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-lg-6">
+                                                <div class="form-group">
+                                                    <input class="input-field" id="contact-email" name="email" placeholder="Your Email" type="email" required>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-lg-6">
+                                                <div class="form-group">
+                                                    <input class="input-field" type="text" id="subject" name="subject" placeholder="Subject">
+                                                </div>
+                                            </div>
+
+                                            <div class="col-lg-12">
+                                                <div class="form-group">
+                                                    <textarea class="input-field" placeholder="Your Message" name="message" id="contact-message" required></textarea>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-lg-12">
+                                                <div class="tmp-button-here">
+                                                    <button class="tmp-btn hover-icon-reverse radius-round w-100" name="submit" type="submit" id="submit">
+                                                        <span class="icon-reverse-wrapper">
+                                        <span class="btn-text">Submit</span>
+                                                        <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                                        <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                                        </span>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</section>
+    <!-- Tpm Get In touch End -->
+
+
+
+    <div class="slider-container">
+        
+        <div class="slides" id="slideTrack">
+            <img src="assets/images/services/101.png" alt="Service 1">
+            <img src="assets/images/services/103.png" alt="Service 2">
+            <img src="assets/images/services/105.png" alt="Service 3">
+            <img src="assets/images/services/107.jpg" alt="Service 4">
+            <img src="assets/images/services/109.jpg" alt="Service 5">
+            <img src="assets/images/services/111.jpg" alt="Service 6">
+            <img src="assets/images/services/113.jpg" alt="Service 7">
+            <img src="assets/images/services/115.png" alt="Service 8">
+            <img src="assets/images/services/117.jpg" alt="Service 9">
+            <img src="assets/images/services/119.png" alt="Service 10">
+            <img src="assets/images/services/121.jpg" alt="Service 11">
+            <img src="assets/images/services/123.jpg" alt="Service 12">
+        </div>
+        
+    </div>
+
+    <div class="slider-container">
+        
+        <div class="slides" id="slideTrack">
+            <img src="assets/images/services/102.png" alt="Service 13">
+            <img src="assets/images/services/104.png" alt="Service 14">
+            <img src="assets/images/services/106.jpg" alt="Service 15">
+            <img src="assets/images/services/108.jpg" alt="Service 16">
+            <img src="assets/images/services/110.jpg" alt="Service 17">
+            <img src="assets/images/services/112.jpg" alt="Service 18">
+            <img src="assets/images/services/114.png" alt="Service 19">
+            <img src="assets/images/services/116.jpg" alt="Service 20">
+            <img src="assets/images/services/118.jpg" alt="Service 21">
+            <img src="assets/images/services/120.jpg" alt="Service 22">
+            <img src="assets/images/services/122.jpg" alt="Service 23">
+            <img src="assets/images/services/124.jpg" alt="Service 24">
+        </div>
+        
+    </div><br><br><br>  
+
+    <!-- Start Footer Area  -->
+    <!-- Start Footer Area  -->
+    <footer class="footer-area footer-style-one-wrapper bg-color-footer bg_images tmp-section-gap">
+        <div class="container">
+            <div class="footer-main footer-style-one">
+                <div class="row g-5">
+                    <div class="col-lg-5 col-md-6">
+                        <div class="single-footer-wrapper border-right mr--20">
+                            <div class="logo">
+                                <a href="index.html">
+                                    <img src="assets/images/logo/logo1.JPG" alt="logo">
+                                </a>
+                            </div>
+                            <p class="description"><span>Get Ready</span> To Create Great</p>
+                            <form action="#" class="newsletter-form-1 mt--40">
+                                <input type="email" placeholder="Email Adress">
+                                <span class="form-icon"><i class="fa-regular fa-envelope"></i></span>
+                            </form><br>
+                        
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-footer-wrapper quick-link-wrap">
+                            <h5 class="ft-title">Quick Link</h5>
+                            <ul class="ft-link tmp-link-animation">
+                                <li>
+                                    <a href="#index">Home</a>
+                                </li>
+                                <li>
+                                    <a href="#about">About Us</a>
+                                </li>
+                                <li>
+                                    <a href="#service">Services</a>
+                                </li>
+                                <li>
+                                    <a href="#project">Project</a>
+                                </li>
+                                <li>
+                                    <a href="#contact">Contact Us</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="single-footer-wrapper contact-wrap">
+                            <h5 class="ft-title">Contact </h5>
+                            <ul class="ft-link tmp-link-animation">
+                                <li><span class="ft-icon"><i class="fa-solid fa-envelope"></i></span><a href="mailto:anilvargis@gmail.com">
+                                    anilvargis@gmail.com
+                                </a>
+                                </li>
+                                <li><span class="ft-icon"><i class="fa-solid fa-envelope"></i></span> <a href="mailto:anilvargis@hotmail.com">
+                                    anilvargis@hotmail.com
+                                </a>
+                                
+                                </li>
+                               
+                                
+                                <li><span class="ft-icon"><i class="fa-solid fa-phone"></i></span><a href="tel:+91 98459 42373">+91 98459 42373 (India)</a></li>
+                                <li><span class="ft-icon"><i class="fa-solid fa-phone"></i></span><a href="tel:+61 416 598 041"> +61 416 598 041 (Australia) </a></li>
+                                <li><span class="ft-icon"><i class="fa-solid fa-phone"></i></span><a href="tel:+1 604 308 5990">+1 604 308 5990 (Canada)</a></li>
+                            </ul>
+                            <div class="social-link footer"> 
+                                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://www.linkedin.com/in/anildavidvargis?trk=contact-info"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div >
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="main-wrapper" style="text-align: center;">
+                        <p class="copy-right-para tmp-link-animation" > <a>Vargis Group </a>
+                            <script>
+                                document.write(new Date().getFullYear())
+                            </script> | All Rights Reserved
+                            <a href="https://cubiccode.in/" > ✍️ Designed By CUBICCODE</a>
+                       
+                        </p>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Footer Area  -->
+    <!-- End Footer Area  -->
+
+
+    <!-- ready chatting option via email -->
+    <div >
+        <label for="click">
+            
+        </label>
+    </div>
+    <!-- ready chatting option via email end -->
+    <!-- progress area start -->
+    <div class="scrollToTop" style="display: block;">
+        <div class="arrowUp">
+            <i class="fa-light fa-arrow-up"></i>
+        </div>
+        <div class="water" style="transform: translate(0px, 87%);">
+            <svg viewBox="0 0 560 20" class="water_wave water_wave_back">
+                <use xlink:href="#wave"></use>
+            </svg>
+            <svg viewBox="0 0 560 20" class="water_wave water_wave_front">
+                <use xlink:href="#wave"></use>
+            </svg>
+            <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 20" style="display: none;">
+                <symbol id="wave">
+                    <path d="M420,20c21.5-0.4,38.8-2.5,51.1-4.5c13.4-2.2,26.5-5.2,27.3-5.4C514,6.5,518,4.7,528.5,2.7c7.1-1.3,17.9-2.8,31.5-2.7c0,0,0,0,0,0v20H420z" fill="#FF014F"></path>
+                    <path d="M420,20c-21.5-0.4-38.8-2.5-51.1-4.5c-13.4-2.2-26.5-5.2-27.3-5.4C326,6.5,322,4.7,311.5,2.7C304.3,1.4,293.6-0.1,280,0c0,0,0,0,0,0v20H420z" fill="#FF014F"></path>
+                    <path d="M140,20c21.5-0.4,38.8-2.5,51.1-4.5c13.4-2.2,26.5-5.2,27.3-5.4C234,6.5,238,4.7,248.5,2.7c7.1-1.3,17.9-2.8,31.5-2.7c0,0,0,0,0,0v20H140z" fill="#FF014F"></path>
+                    <path d="M140,20c-21.5-0.4-38.8-2.5-51.1-4.5c-13.4-2.2-26.5-5.2-27.3-5.4C46,6.5,42,4.7,31.5,2.7C24.3,1.4,13.6-0.1,0,0c0,0,0,0,0,0l0,20H140z" fill="#FF014F"></path>
+                </symbol>
+            </svg>
+
+        </div>
+    </div>
+        
+
+    <script src="assets/js/vendor/jquery.js"></script>
+    <script src="assets/js/vendor/jquery-ui.min.js"></script>
+    <script src="assets/js/vendor/waypoints.min.js"></script>
+
+    <script src="assets/js/plugins/odometer.js"></script>
+    <script src="assets/js/vendor/appear.js"></script>
+
+
+    <script src="assets/js/vendor/jquery-one-page-nav.js"></script>
+    <script src="assets/js/plugins/swiper.js"></script>
+
+    <script src="assets/js/plugins/gsap.js"></script>
+    <script src="assets/js/plugins/splittext.js"></script>
+    <script src="assets/js/plugins/scrolltigger.js"></script>
+    <script src="assets/js/plugins/scrolltoplugins.js"></script>
+    <script src="assets/js/plugins/smoothscroll.js"></script>
+    <!-- bootstrap Js-->
+    <script src="assets/js/vendor/bootstrap.min.js"></script>
+    <script src="assets/js/vendor/waw.js"></script>
+    <script src="assets/js/plugins/isotop.js"></script>
+    <script src="assets/js/plugins/animation.js"></script>
+    <script src="assets/js/plugins/contact.form.js"></script>
+    <script src="assets/js/vendor/backtop.js"></script>
+    <script src="assets/js/plugins/text-type.js"></script>
+    <!-- custom Js -->
+    <script src="assets/js/main.js"></script>
+
+    
+
+    <!-- Font Awesome for WhatsApp Icon -->
+    <script src="https://kit.fontawesome.com/YOUR_FONT_AWESOME_KIT.js" crossorigin="anonymous"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <script>
+        // WhatsApp Number (Change it to your number)
+        var whatsappNumber = "+919845942373"; 
+
+        // Create the WhatsApp Button
+        var whatsappButton = document.createElement("a");
+        whatsappButton.href = "https://wa.me/" + whatsappNumber;
+        whatsappButton.className = "whatsapp-button";
+        whatsappButton.target = "_blank"; // Opens in a new tab
+        whatsappButton.innerHTML = '<i class="fab fa-whatsapp"></i>';
+      
+
+        // Append button to body
+        document.body.appendChild(whatsappButton);
+    </script> 
+<!-- -------------Image Slider------------------- -->
+    <script>
+        let currentIndex = 0;
+        function moveSlide(direction) {
+            const slides = document.getElementById("slideTrack");
+            const slideWidth = slides.children[0].clientWidth + 10;
+            currentIndex += direction;
+            if (currentIndex < 0) currentIndex = 0;
+            if (currentIndex > slides.children.length - 1) currentIndex = slides.children.length - 1;
+            slides.style.transform = `translateX(${-currentIndex * slideWidth}px)`;
+        }
+    </script>
+
+<script>
+    $(document).ready(function(){
+        $(".service-carousel").owlCarousel({
+            loop: true,
+            margin: 30,
+            autoplay: true,
+            autoplayTimeout: 3000,  // Change slide every 3 seconds
+            autoplayHoverPause: true,
+            responsive: {
+                0: { items: 1 },
+                600: { items: 2 },
+                1000: { items: 3 }
+            }
+        });
+    });
+</script>
+</body>
+
+
+
+</html>
